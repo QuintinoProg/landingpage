@@ -31,6 +31,21 @@ header h1 {
     margin-bottom: 10px;
 }
 
+.lista-musicas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.spotify-player {
+    width: 100%;
+}
+
+.spotify-player iframe {
+    border: none;
+    border-radius: 12px;
+}
+
 section {
     margin-bottom: 30px;
 }
