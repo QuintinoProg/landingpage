@@ -82,7 +82,7 @@ form.addEventListener("submit", function (event) {
     };
 
     // ENVIA O ALUNO PARA A API
-    fetch("http://localhost:3000/alunos", {
+   /* fetch("http://localhost:3000/alunos", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
@@ -99,7 +99,7 @@ form.addEventListener("submit", function (event) {
             });
         })
         .then(dados => {
-            console.log(dados.mensagem);
+            console.log(dados.mensagem); */
 
             // PROCESSAMENTO
             if (aluno.nivel === "Iniciante") {
